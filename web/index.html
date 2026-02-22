@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧠 Council — Multi-Agent Evolutionary Debate</title>
+    <meta name="description" content="Watch 6 AI agents debate, vote, and evolve in real-time using Mistral 7B">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">🧠</span>
+                    <div>
+                        <h1>COUNCIL</h1>
+                        <p class="tagline">Multi-Agent Evolutionary Debate System</p>
+                    </div>
+                </div>
+                <div class="connection-status" id="connectionStatus">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Connecting...</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Input Area -->
+        <section class="input-section" id="inputSection">
+            <div class="input-container">
+                <div class="input-wrapper">
+                    <input
+                        type="text"
+                        id="questionInput"
+                        placeholder="Ask the council anything..."
+                        autocomplete="off"
+                    >
+                    <div class="input-controls">
+                        <label class="deep-toggle" title="Deep mode: 3 generations">
+                            <input type="checkbox" id="deepMode">
+                            <span class="toggle-label">🔥 Deep</span>
+                        </label>
+                        <button id="submitBtn" class="submit-btn" disabled>
+                            <span class="btn-text">Summon Council</span>
+                            <span class="btn-icon">→</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Council Arena -->
+        <main class="arena" id="arena">
+            <!-- Events will be injected here dynamically -->
+        </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
